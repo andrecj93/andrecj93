@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+*.log
+.env
+.env.local
+
+# .NET
+bin/
+obj/
+*.user
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Azure / secrets
+*.pem
+*.pfx
+local.settings.json
